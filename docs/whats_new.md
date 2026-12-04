@@ -1,5 +1,11 @@
 # What's New
 
+## 3.3.0 (December 3, 2026)
+
+* Local ocean model data paths can now be configured in model YAML files or overridden with `PTM_<MODEL>_PATH` environment variables. Kerchunk generation and CIOFSOP end-time lookup use the configured path.
+* Constrained `xarray` to versions earlier than 2026.9.0 to retain Zarr 2 support.
+* Pinned the pre-commit CI job to Python 3.11.
+
 ## 3.2.0 (April 9, 2026)
 
 * Now validates geojson geometries to have the correct number of dimensions and coordinates.
